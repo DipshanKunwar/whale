@@ -2,7 +2,7 @@
 require 'connect.php';
 $pdo->setAttribute(PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION);
 
-$id = $_GET['filmID'] ?? null;
+$id = $_GET['id'] ?? null;
 
 $stmt = $pdo->prepare("SELECT * FROM films WHERE filmID = :id");
 $stmt->execute([':id' => $id]);

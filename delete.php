@@ -14,7 +14,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST' && isset($_POST['filmID'])) {
         $stmt->execute([':filmID' => $filmID]);
 
         // Delete the film
-        $stmt = $pdo->prepare("DELETE FROM movies WHERE movieID = :filmID");
+        $stmt = $pdo->prepare("DELETE FROM films WHERE filmID = :filmID");
         $stmt->execute([':filmID' => $filmID]);
 
         $pdo->commit();
